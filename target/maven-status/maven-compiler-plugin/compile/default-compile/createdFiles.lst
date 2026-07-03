@@ -1,0 +1,5 @@
+com\mycompany\prueba1\dao\UsuarioDAO.class
+com\mycompany\prueba1\service\UsuarioService.class
+com\mycompany\prueba1\conexion\ConexionBD.class
+com\mycompany\prueba1\modelo\Usuario.class
+com\mycompany\prueba1\servlet\UsuarioServlet.class
